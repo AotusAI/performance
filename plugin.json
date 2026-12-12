@@ -1,0 +1,36 @@
+{
+  "name": "performance",
+  "version": "1.0.0",
+  "description": "Find backend and frontend performance problems: N+1 queries, hot paths, bundle weight, memory leaks and caching.",
+  "author": {
+    "name": "Aotus"
+  },
+  "license": "MIT",
+  "skills": "skills",
+  "commands": "commands",
+  "aotus": {
+    "apps": [
+      "ide",
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "ide": "1.3.10",
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "categories": [
+      "Performance",
+      "Quality"
+    ],
+    "icon": "icon.svg",
+    "capuchinPreferred": [
+      "commands/perf-audit.md"
+    ]
+  },
+  "homepage": "https://github.com/AotusAI/performance",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/performance.git"
+  }
+}
