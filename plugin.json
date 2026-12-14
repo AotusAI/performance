@@ -1,6 +1,6 @@
 {
   "name": "performance",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Find backend and frontend performance problems: N+1 queries, hot paths, bundle weight, memory leaks and caching.",
   "author": {
     "name": "Aotus"
